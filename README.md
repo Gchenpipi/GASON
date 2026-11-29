@@ -3,7 +3,7 @@
 This is the source code to the paper "GASON: Enhancing Large Language Model Based Software Vulnerability Detection via Code Vulnerability Slice and Information Fusion"
 
 # Pipeline
-![image](figs/pipeline_1226.svg)
+![image](figs/pipeline.svg)
 
 # Datasets
 The two public datasets used in this study are available at the following links. 
